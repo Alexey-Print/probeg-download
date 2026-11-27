@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "package_name": "ru.alexey.homeg4",
+  "version_code": 3,
+  "version_name": "0.3",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.3.apk",
+  "size": 53785,
+  "sha256": "c0cd69cddd899578f11ab41e654e5d5f21a21f6e6bf1ae8c5c513b92435144bb",
+  "notes": "Автоматическая проверка и скачивание обновлений по Wi-Fi; установка с подтверждением Android. Работа камеры — как в 0.2."
+}
