@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 3,
-  "version_name": "0.3",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.3.apk",
-  "size": 53785,
-  "sha256": "c0cd69cddd899578f11ab41e654e5d5f21a21f6e6bf1ae8c5c513b92435144bb",
-  "notes": "Автоматическая проверка и скачивание обновлений по Wi-Fi; установка с подтверждением Android. Работа камеры — как в 0.2."
+  "version_code": 4,
+  "version_name": "0.4",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.4.apk",
+  "size": 61977,
+  "sha256": "a664ba7a8f7b4d420d2f4439f7445444d042d53ff6c7575c76e61e7d1c613ca1",
+  "notes": "Автоматическое подключение телефона и планшета без ввода кодов и IP. Одно подтверждение на планшете, затем устройства запоминают друг друга. Исправлен выбор Wi-Fi при VPN и добавлено запасное соединение."
 }
