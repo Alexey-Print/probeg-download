@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 7,
-  "version_name": "0.7",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.7.apk",
+  "version_code": 8,
+  "version_name": "0.8",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.8.apk",
   "size": 70169,
-  "sha256": "919125ea85710f9fafbbe02cfc325f95c59733a138932911b13686255bc06004",
-  "notes": "Первый этап оформления: компактный главный экран без прокрутки, тёмные карточки, яркие кнопки; на альбомном планшете две колонки. Связь, камера, настройки и данные сохранены. Погода/часы и настройка цветов запланированы следующими этапами. Установите поверх прежней версии без удаления."
+  "sha256": "71a08eee130e4a967bf92655c4591cc0b9d87ca5523994cbcb21e8d8e8484e6a",
+  "notes": "Исправлен вылет при открытии главного экрана версии 0.7. Дизайн, связь и настройки сохранены. Установите поверх прежней версии без удаления."
 }
