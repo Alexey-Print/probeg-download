@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 8,
-  "version_name": "0.8",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.8.apk",
-  "size": 70169,
-  "sha256": "71a08eee130e4a967bf92655c4591cc0b9d87ca5523994cbcb21e8d8e8484e6a",
-  "notes": "Исправлен вылет при открытии главного экрана версии 0.7. Дизайн, связь и настройки сохранены. Установите поверх прежней версии без удаления."
+  "version_code": 9,
+  "version_name": "0.9",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.9.apk",
+  "size": 74265,
+  "sha256": "aadff7025728c2bbb140595bc680f0c5db1921b8dc1151cf120848e75b0cd373",
+  "notes": "Добавлен запасной прямой поиск планшета в домашней сети при пробном сигнале и подробные статусы получения/ответа. Установить поверх на телефон и планшет; VPN оставить включённым, исключение Домой — G4 в Happ сохранить."
 }
