@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 11,
-  "version_name": "0.11",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.11.apk",
+  "version_code": 12,
+  "version_name": "0.12",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.12.apk",
   "size": 74265,
-  "sha256": "a99d0fde821272890dae1a921cc385b366d646df325fa01d94bcc58be34335f8",
-  "notes": "Автоматическое запасное соединение через системный маршрут Android при отказе выбранного IP. Рабочий маршрут запоминается после проверенного ответа планшета. VPN и прежние настройки сохраняются. Достаточно обновить телефон; планшет 0.9 совместим."
+  "sha256": "47ed297e264021c5e039609479a13a093c3889cd3b6a9a534e2eb0de738b716e",
+  "notes": "Ускорены проверки экрана при открытии G4: первая через 0,2 с вместо 1,2 с, затем каждые 0,25 с до открытия видео. Обновите планшет. Связь с телефоном 0.11 совместима. Данные, пробуждение, таймеры и дизайн сохраняются. Скорость загрузки самого видео Aqara зависит от её соединения с камерой."
 }
