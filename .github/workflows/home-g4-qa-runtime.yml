@@ -1,0 +1,48 @@
+name: Home G4 QA runtime
+on:
+  push:
+    branches: [home-g4-qa-apksigner-023]
+    paths: ['.github/workflows/home-g4-qa-runtime.yml']
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Recover standard SDK and test dependencies
+        shell: bash
+        run: |
+          set -euxo pipefail
+          mkdir -p bundle/lib bundle/sdk
+          cat > pom.xml <<'EOF'
+          <project xmlns="http://maven.apache.org/POM/4.0.0">
+            <modelVersion>4.0.0</modelVersion><groupId>qa</groupId><artifactId>runtime</artifactId><version>1</version>
+            <repositories><repository><id>google</id><url>https://dl.google.com/dl/android/maven2/</url></repository></repositories>
+            <dependencies>
+              <dependency><groupId>org.robolectric</groupId><artifactId>robolectric</artifactId><version>4.14.1</version></dependency>
+              <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version></dependency>
+              <dependency><groupId>org.eclipse.jdt</groupId><artifactId>ecj</artifactId><version>3.40.0</version></dependency>
+            </dependencies>
+          </project>
+          EOF
+          mvn -B -q dependency:copy-dependencies -DoutputDirectory="$PWD/bundle/lib"
+          for aar in bundle/lib/*.aar; do
+            [ -e "$aar" ] || continue
+            unzip -p "$aar" classes.jar > "${aar%.aar}.jar"
+            rm "$aar"
+          done
+          for v in 10-robolectric-5803371-i7 15-robolectric-12650502-i7; do
+            curl -fsSL --retry 2 "https://repo.maven.apache.org/maven2/org/robolectric/android-all-instrumented/$v/android-all-instrumented-$v.jar" -o "bundle/sdk/android-all-instrumented-$v.jar"
+          done
+          root="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          cp "$root/platforms/android-35/android.jar" bundle/sdk/android.jar
+          aapt2=$(find "$root/build-tools" -type f -name aapt2 | sort -V | tail -1)
+          cp "$aapt2" bundle/sdk/aapt2
+          (cd bundle && find lib sdk -type f -exec sha256sum {} + > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-test-runtime
+          path: bundle/
+          retention-days: 1
+          compression-level: 0
