@@ -42,7 +42,23 @@ jobs:
           (cd bundle && find lib sdk -type f -exec sha256sum {} + > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
-          name: android-test-runtime
-          path: bundle/
+          name: android-test-sdk29
+          path: bundle/sdk/android-all-instrumented-10-robolectric-5803371-i7.jar
+          retention-days: 1
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-test-sdk35
+          path: bundle/sdk/android-all-instrumented-15-robolectric-12650502-i7.jar
+          retention-days: 1
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-test-libs
+          path: |
+            bundle/lib/
+            bundle/sdk/android.jar
+            bundle/sdk/aapt2
+            bundle/SHA256SUMS
           retention-days: 1
           compression-level: 0
