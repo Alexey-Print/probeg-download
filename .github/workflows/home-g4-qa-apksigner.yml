@@ -1,0 +1,28 @@
+name: Home G4 QA verifier
+on:
+  push:
+    branches: [home-g4-qa-apksigner-023]
+    paths: ['.github/workflows/home-g4-qa-apksigner.yml']
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Locate official Android build tools
+        shell: bash
+        run: |
+          set -eu
+          root="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          jar=$(find "$root/build-tools" -name apksigner.jar | sort -V | tail -1)
+          test -f "$jar"
+          mkdir -p verifier
+          cp "$jar" verifier/apksigner.jar
+          java -jar verifier/apksigner.jar version
+          sha256sum verifier/apksigner.jar > verifier/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-apksigner-qa
+          path: verifier/
+          retention-days: 1
