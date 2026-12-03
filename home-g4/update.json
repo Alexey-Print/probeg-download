@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 22,
-  "version_name": "0.22",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.22.apk",
+  "version_code": 23,
+  "version_name": "0.23",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.23.apk",
   "size": 102937,
-  "sha256": "a6c131602a495cbd1bfbc4f6dd49d685de34e8fc4dbf3985bd7cfcce38abb10d",
-  "notes": "Восстановление планшетного приёмника после ошибки запуска или закрытия соединения. Повтор запуска через 5 секунд и при появлении Wi-Fi; защита от двойного запуска. Пара, настройки, погода, камера и таймеры сохраняются. Обновите прежде всего планшет."
+  "sha256": "321e1d2d476da876520fae44a6dbd712098be90a30a2cd68c06bdc6fe9484bd8",
+  "notes": "Ускорен переход к карточке камеры G4 после успешного открытия списка устройств. Таймер, защита от повторных нажатий, связь и настройки сохранены. Обновите прежде всего планшет."
 }
