@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 23,
-  "version_name": "0.23",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.23.apk",
+  "version_code": 24,
+  "version_name": "0.24",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.24.apk",
   "size": 102937,
-  "sha256": "321e1d2d476da876520fae44a6dbd712098be90a30a2cd68c06bdc6fe9484bd8",
-  "notes": "Ускорен переход к карточке камеры G4 после успешного открытия списка устройств. Таймер, защита от повторных нажатий, связь и настройки сохранены. Обновите прежде всего планшет."
+  "sha256": "d3d3513d79e62baf0eaf15f44e0fd73204fab1f1579a23a27c0cc0045d1c2196",
+  "notes": "Исправлен переход к камере с пустой главной панели Aqara Home. Сначала открывается вкладка «Устройства». Если панель остаётся на месте, следующая попытка использует её ссылку на карточки. Обновите планшет."
 }
