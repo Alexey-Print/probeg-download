@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 25,
-  "version_name": "0.25",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.25.apk",
+  "version_code": 26,
+  "version_name": "0.26",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.26.apk",
   "size": 102937,
-  "sha256": "61e3491416220353a2fb6ed931f2cc2cb58b7ad37e75560d9c224dd552e7cd87",
-  "notes": "Исправлено повторное открытие камеры после выхода на рабочий стол. Обновите планшет."
+  "sha256": "dee9fee5d7769db841c77fc264b7b4c27023bf5414112fc38efe52b8d9284071",
+  "notes": "Приложение завершает просмотр по таймеру, даже если экран G4 не удалось распознать, пока Aqara открыта на планшете. Существенная задержка таймера теперь видна в журнале. Обновите планшет."
 }
