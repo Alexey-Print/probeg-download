@@ -62,3 +62,5 @@ jobs:
             bundle/SHA256SUMS
           retention-days: 1
           compression-level: 0
+
+# Rebuild the test dependencies for the next Home G4 release.
