@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 32,
-  "version_name": "0.32",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.32.apk",
+  "version_code": 33,
+  "version_name": "0.33",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.33.apk",
   "size": 102937,
-  "sha256": "5898cf6d1f089155aac3f3b39b3a95ee26d9c458b143047e54749b21ea9c79df",
-  "notes": "Переход к G4 теперь также запускается по событию Android об открытии или обновлении окна Aqara. Обновите планшет."
+  "sha256": "18cdf842ee16aa9c84ea18bda39872307610298a346b840f4bddadab9031d3ab",
+  "notes": "На планшете приложение распознаёт верхнее окно Aqara даже при задержке фокуса или события Android и продолжает открывать G4."
 }
