@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 30,
-  "version_name": "0.30",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.30.apk",
+  "version_code": 31,
+  "version_name": "0.31",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.31.apk",
   "size": 102937,
-  "sha256": "f1aa168f836069e8053f4a766f4c0d88e949eb9fb0b3549b007f751eca784e5b",
-  "notes": "После выхода из Aqara на рабочий стол повторный сигнал снова открывает Aqara, даже если просмотр ещё не начался. Обновите планшет."
+  "sha256": "a5cd2f9f9f42dbbddae7a82a0d3245e07a566bba20c7a4867de669d70e8ccd42",
+  "notes": "Если Aqara остаётся на пустой панели, приложение повторяет открытие списка устройств касанием ссылки. По таймеру с распознанной пустой панели возвращается экран «Домой — G4»."
 }
