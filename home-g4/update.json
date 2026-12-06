@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 34,
-  "version_name": "0.34",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.34.apk",
+  "version_code": 35,
+  "version_name": "0.35",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.35.apk",
   "size": 102937,
-  "sha256": "62fceb992eea1423c0b114eb19e994f562afa131ffc96a1104cb45e8f2b68fe4",
-  "notes": "Если Android не показывает службе окно Aqara при запуске G4, планшет запрашивает список окон заново."
+  "sha256": "4304c9063095e3f5b52a8b4493e6df2a50bb921dfcaf57600e85072f782ef538",
+  "notes": "Запуск со штатного рабочего стола через видимый ярлык G4 и возврат к часам после просмотра."
 }
