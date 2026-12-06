@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 36,
-  "version_name": "0.36",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.36.apk",
-  "size": 107033,
-  "sha256": "05b8c86bac92437d4e8c0d4afb98d772f6e169920a213587ac6cc257f8264d64",
-  "notes": "Отсчёт времени просмотра начинается после завершения запуска Aqara через Android."
+  "version_code": 37,
+  "version_name": "0.37",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.37.apk",
+  "size": 111129,
+  "sha256": "e98a08a0946b4a2ed49ae6a2588b4d359a94675b5596d574ece056fb68f70586",
+  "notes": "В настройках планшета появился «Прямой запуск G4». Чтобы открыть камеру по сигналу, один раз привяжите системный ярлык Aqara."
 }
