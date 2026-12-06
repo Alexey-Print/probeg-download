@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 28,
-  "version_name": "0.28",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.28.apk",
+  "version_code": 29,
+  "version_name": "0.29",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.29.apk",
   "size": 102937,
-  "sha256": "0a2f2136057b5cf92932e966ce4d198d517d57593953ff769e2a3107af9efd52",
-  "notes": "Отсчёт пробного просмотра идёт отдельно от чтения экрана Aqara. После истечения времени запоздалый результат не открывает карточки. Обновите планшет."
+  "sha256": "845b23f12b28e4e1822c6556a4ad12aae376ef868e764f850a93e9bbd18eb078",
+  "notes": "Исправлен переход к списку устройств Aqara и добавлено распознавание карточки «Дверной Видеозвонок», которая видна на планшете. Обновите планшет."
 }
