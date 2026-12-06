@@ -22,11 +22,12 @@ jobs:
           tools_dir=$(dirname "$(dirname "$jar")")
           cp "$tools_dir/zipalign" verifier/zipalign
           cp "$tools_dir/aapt2" verifier/aapt2
+          cp "$tools_dir/lib/d8.jar" verifier/d8.jar
           for dir in "$tools_dir/lib" "$tools_dir/lib64"; do
             if [ -f "$dir/libc++.so" ]; then cp "$dir/libc++.so" verifier/; fi
           done
           java -jar verifier/apksigner.jar version
-          sha256sum verifier/apksigner.jar > verifier/SHA256SUMS
+          sha256sum verifier/apksigner.jar verifier/d8.jar > verifier/SHA256SUMS
       - uses: actions/upload-artifact@v4
         with:
           name: android-apksigner-qa
