@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 37,
-  "version_name": "0.37",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.37.apk",
+  "version_code": 38,
+  "version_name": "0.38",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.38.apk",
   "size": 111129,
-  "sha256": "e98a08a0946b4a2ed49ae6a2588b4d359a94675b5596d574ece056fb68f70586",
-  "notes": "В настройках планшета появился «Прямой запуск G4». Чтобы открыть камеру по сигналу, один раз привяжите системный ярлык Aqara."
+  "sha256": "1818982e001ffc90ee40055092d2c2e4dfc9a9b1e7f9bfe82a611f1b57a8c97b",
+  "notes": "После установки приложение показывает текущую версию. Старая надпись из прошлой проверки больше не появляется."
 }
