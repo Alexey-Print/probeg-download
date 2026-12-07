@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 38,
-  "version_name": "0.38",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.38.apk",
+  "version_code": 39,
+  "version_name": "0.39",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.39.apk",
   "size": 111129,
-  "sha256": "1818982e001ffc90ee40055092d2c2e4dfc9a9b1e7f9bfe82a611f1b57a8c97b",
-  "notes": "После установки приложение показывает текущую версию. Старая надпись из прошлой проверки больше не появляется."
+  "sha256": "d4c4261735333aee7defb3dc4dbe01ae896fcd1605a0bc8af8e75d0b062f48aa",
+  "notes": "Планшет проверяет, открылась ли камера после запуска ярлыка. Если осталась синяя главная Aqara, пытается перейти к видеозвонку."
 }
