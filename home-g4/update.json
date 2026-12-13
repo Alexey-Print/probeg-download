@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 41,
-  "version_name": "0.41",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.41.apk",
-  "size": 106764,
-  "sha256": "e8f3277548fefa0cecdb14107cc5c7a628089092c6929dd67c439cae635bc845",
-  "notes": "При временном отключении службы G4 планшет ждёт до 8 секунд. Если служба подключится, планшет передаст ей полученный сигнал."
+  "version_code": 42,
+  "version_name": "0.42",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.42.apk",
+  "size": 107559,
+  "sha256": "891b1dc75d13ef37c2ad6f2973c793dd340f92daadc8207c9d1aab7fd4c3a829",
+  "notes": "Пробный сигнал при открытом приложении запускает Aqara из активного окна «Домой — G4»."
 }
