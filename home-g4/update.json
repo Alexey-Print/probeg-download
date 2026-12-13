@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 39,
-  "version_name": "0.39",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.39.apk",
-  "size": 111129,
-  "sha256": "d4c4261735333aee7defb3dc4dbe01ae896fcd1605a0bc8af8e75d0b062f48aa",
-  "notes": "Планшет проверяет, открылась ли камера после запуска ярлыка. Если осталась синяя главная Aqara, пытается перейти к видеозвонку."
+  "version_code": 41,
+  "version_name": "0.41",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.41.apk",
+  "size": 106764,
+  "sha256": "e8f3277548fefa0cecdb14107cc5c7a628089092c6929dd67c439cae635bc845",
+  "notes": "При временном отключении службы G4 планшет ждёт до 8 секунд. Если служба подключится, планшет передаст ей полученный сигнал."
 }
