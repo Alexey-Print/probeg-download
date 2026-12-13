@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 45,
-  "version_name": "0.45",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.45.apk",
-  "size": 108769,
-  "sha256": "e54f18eff45cacf5c408756c169285f16973d184fc2cb47721c21a472c89c8c8",
-  "notes": "Быстрее открывается полноэкранный просмотр камеры G4 после перехода из списка устройств Aqara."
+  "version_code": 46,
+  "version_name": "0.46",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.46.apk",
+  "size": 108780,
+  "sha256": "db149662256c0a220549cdfe89e2b90bb18f7ebdd3c2a92b67fba6e2370bb90e",
+  "notes": "С пустой панели Aqara камера открывается через точную ссылку «Все карты устройств»."
 }
