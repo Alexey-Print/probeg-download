@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package_name": "ru.alexey.homeg4",
-  "version_code": 43,
-  "version_name": "0.43",
-  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.43.apk",
-  "size": 108188,
-  "sha256": "7087e5040b3855d2611ed8a080d3d9eb0cff54090a50465f9ce2b54c731370e1",
-  "notes": "Для знакомого планшета телефон повторяет пробный сигнал один раз и быстрее завершает проверку при отсутствии ответа."
+  "version_code": 44,
+  "version_name": "0.44",
+  "apk_url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/home-g4/versions/Home-G4-0.44.apk",
+  "size": 108750,
+  "sha256": "1c2e4baeb4289782ba968dcba94bf71cb262b98056381e88296baf86077e9e32",
+  "notes": "Кнопка «К часам» возвращает панель. На планшете уведомление Aqara Home «Домофон G4» запускает камеру."
 }
