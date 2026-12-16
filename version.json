@@ -1,14 +1,14 @@
 {
-  "version": "2.33",
-  "version_code": 1024233,
+  "version": "2.35",
+  "version_code": 1024235,
   "url": "https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/Probeg.apk",
-  "note": "Восстановление версии 2.31 после ошибки запуска 2.32.",
+  "note": "Восстановление плавающего окна после сна магнитолы; история замен масла. Универсальный APK для обеих ссылок.",
   "universal": {
     "size": 36879421,
-    "sha256": "2a96146b57404f72771da801068e7f8b1ca51d867ce9235a20f98ff428c762a7"
+    "sha256": "50d87d2f70f8dc7b4e8689ccb8212aab84f1183b9b8f1afbf851a686214e7b7b"
   },
   "arm64": {
-    "size": 19491074,
-    "sha256": "f9e50deefde7dd6d3de3131f89f509d214a4fb9dbc26f4b00ecc77ec007422e1"
+    "size": 36879421,
+    "sha256": "50d87d2f70f8dc7b4e8689ccb8212aab84f1183b9b8f1afbf851a686214e7b7b"
   }
 }
