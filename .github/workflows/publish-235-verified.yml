@@ -1,0 +1,59 @@
+name: Publish verified Probeg 2.35
+on:
+  push:
+    branches: [publish-2.35-verified]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Reconstruct and verify exact signed APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "publish-2.35-verified"
+          git fetch --no-tags --depth=1 origin main
+          test "$(git rev-parse FETCH_HEAD)" = "80cbc71775fbcf21c21731f5d0cfc8d84ab0a464"
+          python3 .publish235/reconstruct.py "$RUNNER_TEMP/Probeg-2.35.apk"
+          BT="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
+          test -x "$BT/apksigner"
+          "$BT/apksigner" verify --verbose --print-certs "$RUNNER_TEMP/Probeg-2.35.apk" | tee "$RUNNER_TEMP/signature235.txt"
+          grep -F 'ae84ec073947961c4f0f5d9e53441dddb00f4c0a262ebbe369aa5011f689ce8a' "$RUNNER_TEMP/signature235.txt"
+          grep -F 'Verified using v2 scheme (APK Signature Scheme v2): true' "$RUNNER_TEMP/signature235.txt"
+          "$BT/zipalign" -c -p 4 "$RUNNER_TEMP/Probeg-2.35.apk"
+          "$BT/aapt" dump badging "$RUNNER_TEMP/Probeg-2.35.apk" > "$RUNNER_TEMP/badging235.txt"
+          grep -F "package: name='ru.aleksey.probeg' versionCode='1024235' versionName='2.35'" "$RUNNER_TEMP/badging235.txt"
+          test "$(git hash-object "$RUNNER_TEMP/Probeg-2.35.apk")" = 9dde32ece3e5568a24de2245b2d70258ba61034e
+      - name: Atomically publish verified APK and version metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin main
+          test "$(git rev-parse FETCH_HEAD)" = "80cbc71775fbcf21c21731f5d0cfc8d84ab0a464"
+          git checkout --detach FETCH_HEAD
+          cp "$RUNNER_TEMP/Probeg-2.35.apk" Probeg.apk
+          cp Probeg.apk Probeg-arm64.apk
+          cp Probeg.apk Probeg-2.35.apk
+          python3 - <<'PY'
+          import json, pathlib, hashlib
+          raw=pathlib.Path('Probeg.apk').read_bytes()
+          sha=hashlib.sha256(raw).hexdigest()
+          assert sha=='50d87d2f70f8dc7b4e8689ccb8212aab84f1183b9b8f1afbf851a686214e7b7b'
+          meta={'size':len(raw),'sha256':sha}
+          info={'version':'2.35','version_code':1024235,'url':'https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/Probeg.apk','note':'Восстановление плавающего окна после сна магнитолы; история замен масла. Универсальный APK для обеих ссылок.','universal':meta,'arm64':meta}
+          pathlib.Path('version.json').write_text(json.dumps(info,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          pathlib.Path('Probeg-2.35.sha256').write_text(sha+'  Probeg-2.35.apk\n')
+          for n in ['Probeg-arm64.apk','Probeg-2.35.apk']:
+              assert pathlib.Path(n).read_bytes()==raw
+          pathlib.Path('README.md').write_text('# Пробег — скачать приложение\n\nТекущая версия: **2.35** (1024235).\n\n- [Универсальный APK для телефона и магнитолы](https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/Probeg.apk)\n- [APK для ARM64 (универсальная сборка)](https://raw.githubusercontent.com/Alexey-Print/probeg-download/main/Probeg-arm64.apk)\n\nУстанавливайте поверх прежней версии, не удаляя приложение. Исправлено восстановление плавающего окна после сна магнитолы, добавлена история замен масла.\n',encoding='utf-8')
+          PY
+          git config user.name "probeg-ci"
+          git config user.email "ci@localhost"
+          git add -- Probeg.apk Probeg-arm64.apk Probeg-2.35.apk Probeg-2.35.sha256 version.json README.md
+          git commit -m "Publish verified Probeg 2.35"
+          git push origin HEAD:main
